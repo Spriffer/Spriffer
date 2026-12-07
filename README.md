@@ -92,17 +92,6 @@ Arquitetura · Performance · Simplicidade
   <img src="https://img.shields.io/badge/Unreal%20Engine-0E1128?style=for-the-badge&logo=unrealengine&logoColor=white" />
 </p>
 
-
-
-## Products
-
-<table>
-<tr><td width="32%"><b><a href="https://github.com/Spriffer/java-fundamentals">java-fundamentals</a></b></td><td>Java fundamentals, covering core syntax, object-oriented programming, data structures, algorithms, and exception handling.<br/><sub>open source · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/Spriffer/cpp-fundamentals">cpp-fundamentals</a></b></td><td>C++ fundamentals, covering core syntax, data structures, algorithms, memory management, and object-oriented programming.<br/><sub>open source · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/Spriffer/inventory-management">inventory-management</a></b></td><td>Inventory management system with robust SQL operations, relational database design, and advanced CRUD functionality.<br/><sub>open source · 0 stars</sub></td></tr>
-<tr><td width="32%"><b><a href="https://github.com/Spriffer/finance-saas">finance-saas</a></b></td><td>Full-stack finance management SaaS with authentication, CRUD operations, and PostgreSQL database integration.<br/><sub>open source · 0 stars</sub></td></tr>
-</table>
-
 ## Momentum
 
 <table>
